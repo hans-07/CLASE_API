@@ -57,3 +57,47 @@ CREATE TABLE posts(
 
 
 -- COMMENTS
+CREATE TABLE comments(
+    id INTEGER AUTO_INCREMENT,
+    postId INTEGER NOT NULL,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    body TEXT NOT NULL,
+
+    CONSTRAINT pk_comments PRIMARY KEY (id),
+    CONSTRAINT fk_comments_posts FOREIGN KEY (postId) REFERENCES posts(id)
+) COMMENT = 'Comentarios de publicaciones de JsonPlaceholder';
+
+-- Album
+CREATE TABLE albums(
+    id INTEGER AUTO_INCREMENT,
+    userId INTEGER NOT NULL,
+    title VARCHAR(255) NOT NULL,
+
+    CONSTRAINT pk_albums PRIMARY KEY (id),
+    CONSTRAINT fk_albums_users FOREIGN KEY (userId) REFERENCES users(id)
+) COMMENT = 'Albumes de usuarios de JsonPlaceholder';
+
+
+-- Photos
+CREATE TABLE photos(
+    id INTEGER AUTO_INCREMENT,
+    albumId INTEGER NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    url VARCHAR(255) NOT NULL,
+    thumbnailUrl VARCHAR(255) NOT NULL,
+
+    CONSTRAINT pk_photos PRIMARY KEY (id),
+    CONSTRAINT fk_photos_albums FOREIGN KEY (albumId) REFERENCES albums(id)
+) COMMENT = 'Fotos de albumes de JsonPlaceholder';
+
+-- todos
+CREATE TABLE todos(
+    id INTEGER AUTO_INCREMENT,
+    userId INTEGER NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    completed BOOLEAN NOT NULL,
+
+    CONSTRAINT pk_todos PRIMARY KEY (id),
+    CONSTRAINT fk_todos_users FOREIGN KEY (userId) REFERENCES users(id)
+) COMMENT = 'Tareas de usuarios de JsonPlaceholder';
