@@ -1,6 +1,6 @@
 # CLASE_API: JSONPlaceholder
 
-Aplicación de consola basada en el consumo de API con JSONPALCEHOLDERS. Cada recurso (`posts`, `comments`, `albums`, `photos`, `todos` y `users`) tiene módulos propios para presentación y negocio, con GET de todos, GET por ID, POST, PUT y DELETE.
+Aplicación de consola basada en el consumo de API con JSONPlaceholder. Cada recurso (`posts`, `comments`, `albums`, `photos`, `todos` y `users`) tiene módulos propios para presentación y negocio, con GET de todos, GET por ID, POST, PUT y DELETE.
 
 ## Ejecutar
 
