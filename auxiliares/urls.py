@@ -1,11 +1,10 @@
-'''URLS de JSONPLACEHOLDER
+"""URLs de los recursos públicos de JSONPlaceholder."""
 
-url's usadas para obtener datos desde JSONPLACEHOLDER
-'''
+BASE_URL = "https://jsonplaceholder.typicode.com"
 
-posts_url = 'https://jsonplaceholder.typicode.com/posts'
-comments_url = 'https://jsonplaceholder.typicode.com/comments'
-albums_url = 'https://jsonplaceholder.typicode.com/albums'
-photos_url = 'https://jsonplaceholder.typicode.com/photos'
-todos_url = 'https://jsonplaceholder.typicode.com/todos'
-users_url = 'https://jsonplaceholder.typicode.com/users'
+posts_url = f"{BASE_URL}/posts"
+comments_url = f"{BASE_URL}/comments"
+albums_url = f"{BASE_URL}/albums"
+photos_url = f"{BASE_URL}/photos"
+todos_url = f"{BASE_URL}/todos"
+users_url = f"{BASE_URL}/users"
